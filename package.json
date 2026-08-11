@@ -1,0 +1,13 @@
+{
+  "name": "latex-visual-editor",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n backend,frontend -c blue,green \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install",
+    "test:parser": "npm --prefix backend run test:parser"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

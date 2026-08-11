@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+
+# uploaded documents / build workspace
+.data/
+
+# misc
+.DS_Store
+*.log
+next-env.d.ts
+*.tsbuildinfo
